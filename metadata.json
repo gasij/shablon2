@@ -1,0 +1,6 @@
+{
+  "name": "Starex Auto",
+  "description": "Auto parts store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
